@@ -1,0 +1,13 @@
+{
+  "_type": "siteConfig",
+  "name": "PT Artha Septa Global Group",
+  "tagline": "Shaping a Sustainable Future Through Diversified Excellence",
+  "subtitle": "Company Profile & Strategic Prospects",
+  "description": "PT Artha Septa Global Group is a diversified holding company committed to professionalism, innovation, and sustainability across industries. By integrating multiple business sectors, we deliver high-quality, customer-oriented solutions — driving sustainable growth, building long-term partnerships, and consistently creating added value for customers, investors, and all stakeholders while contributing to broader economic development.",
+  "stats": [
+    { "label": "Projects completed", "value": "45+" },
+    { "label": "Business units", "value": "6" },
+    { "label": "Core pillars", "value": "3" },
+    { "label": "Strategic partners", "value": "7" }
+  ]
+}
